@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>משחק הלבשה</title>
+  <link rel="stylesheet" href="s.css" />
+</head>
+<body>
+  <div class="game">
+    <h1>משחק הילדה להלבשה</h1>
+    <div class="board">
+      <section class="girl-area">
+        <div class="girl">
+          <div class="head"></div>
+          <div id="hair" class="item hair hair-style1"></div>
+          <div class="neck"></div>
+          <div class="body"></div>
+          <div id="top" class="item top top-style1"></div>
+          <div id="bottom" class="item bottom bottom-style1"></div>
+          <div id="shoes" class="item shoes shoes-style1"></div>
+        </div>
+      </section>
+      <section class="controls">
+        <div class="control-group">
+          <h2>שיער</h2>
+          <button type="button" onclick="changeCloth('hair', 0)">שיער ורוד</button>
+          <button type="button" onclick="changeCloth('hair', 1)">שיער סגול</button>
+          <button type="button" onclick="changeCloth('hair', 2)">שיער חום</button>
+        </div>
+        <div class="control-group">
+          <h2>חולצה</h2>
+          <button type="button" onclick="changeCloth('top', 0)">חולצה צהובה</button>
+          <button type="button" onclick="changeCloth('top', 1)">חולצה כחולה</button>
+          <button type="button" onclick="changeCloth('top', 2)">חולצה ירוקה</button>
+        </div>
+        <div class="control-group">
+          <h2>חצאית</h2>
+          <button type="button" onclick="changeCloth('bottom', 0)">חצאית ורודה</button>
+          <button type="button" onclick="changeCloth('bottom', 1)">חצאית אדומה</button>
+          <button type="button" onclick="changeCloth('bottom', 2)">חצאית כחולה</button>
+        </div>
+        <div class="control-group">
+          <h2>נעליים</h2>
+          <button type="button" onclick="changeCloth('shoes', 0)">נעליים שחורות</button>
+          <button type="button" onclick="changeCloth('shoes', 1)">נעליים לבנות</button>
+          <button type="button" onclick="changeCloth('shoes', 2)">נעליים צהובות</button>
+        </div>
+        <div class="control-actions">
+          <button type="button" onclick="resetGame()">איפוס</button>
+        </div>
+      </section>
+    </div>
+    <div class="score" id="score">בחרי פריטים כדי להלביש את הילדה.</div>
+  </div>
+  <script src="abc.js"></script>
+</body>
+</html>
